@@ -1,0 +1,37 @@
+{
+  "version": 2,
+  "name": "DIG Client Pack",
+  "files": [
+    {
+      "path": "modloader/anim/dig_anim.ifp",
+      "url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/modloader/anim/dig_anim.ifp",
+      "size": 1027,
+      "crc32": "3D5BADDD",
+      "sha256": "AE7B7B7E24077BB463E1D551B0302E8624D7D0B9002CD939A59D132645B9E47E"
+    },
+    {
+      "path": "modloader/audio/dig_engine.ogg",
+      "url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/modloader/audio/dig_engine.ogg",
+      "size": 1572864,
+      "crc32": "CA8766FF",
+      "sha256": "04917BBC63A6C6A9BE569FEC5D3964855577C49B28960A70EC358AAED02D8375"
+    },
+    {
+      "path": "modloader/racing/racing.dff",
+      "url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/modloader/racing/racing.dff",
+      "size": 2051,
+      "crc32": "0D0B1C6A",
+      "sha256": "884D908DD0DEE2D46833C168BDC4D12BD5086E4F01761F49C1FFF708C42AB94F"
+    },
+    {
+      "path": "modloader/vehicle/dig_infernus.dff",
+      "url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/modloader/vehicle/dig_infernus.dff",
+      "size": 3145728,
+      "crc32": "2B5FEE06",
+      "sha256": "54762CBEA8B7AA2472D5AD1FA7D9B9B9852FC2136089F9A80D68B4F58FAD2E7B"
+    }
+  ],
+  "remove": [
+    "cleo\\dig_engine_sound.cs"
+  ]
+}

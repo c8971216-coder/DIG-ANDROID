@@ -1,9 +1,10 @@
-
 {
   "launcher_version": "1.0.0",
   "client_version": "0.0.1",
   "latest_version": "1.0.0",
   "update_available": false,
   "changelog": "DIG Android Launcher initial release",
-  "download_url": ""
+  "download_url": "",
+  "manifest_url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/manifest.json",
+  "news_url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/news.json"
 }
