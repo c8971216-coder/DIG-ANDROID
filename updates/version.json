@@ -9,8 +9,8 @@
   "news_url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/news.json",
   "base_pack": {
     "version": "1",
-    "url": "",
-    "size": 0,
-    "sha256": ""
+    "url": "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/dig-base.zip",
+    "size": 521267666,
+    "sha256": "fe7524f66bae4581ed3d8042fe0a92af9e25222890f3f7624f4c677f7b95c88b"
   }
 }

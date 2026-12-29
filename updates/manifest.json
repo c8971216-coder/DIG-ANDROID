@@ -1,37 +1,159 @@
 {
-  "version": 2,
-  "name": "DIG Client Pack",
-  "files": [
-    {
-      "path": "modloader/anim/dig_anim.ifp",
-      "url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/modloader/anim/dig_anim.ifp",
-      "size": 1027,
-      "crc32": "3D5BADDD",
-      "sha256": "AE7B7B7E24077BB463E1D551B0302E8624D7D0B9002CD939A59D132645B9E47E"
-    },
-    {
-      "path": "modloader/audio/dig_engine.ogg",
-      "url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/modloader/audio/dig_engine.ogg",
-      "size": 1572864,
-      "crc32": "CA8766FF",
-      "sha256": "04917BBC63A6C6A9BE569FEC5D3964855577C49B28960A70EC358AAED02D8375"
-    },
-    {
-      "path": "modloader/racing/racing.dff",
-      "url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/modloader/racing/racing.dff",
-      "size": 2051,
-      "crc32": "0D0B1C6A",
-      "sha256": "884D908DD0DEE2D46833C168BDC4D12BD5086E4F01761F49C1FFF708C42AB94F"
-    },
-    {
-      "path": "modloader/vehicle/dig_infernus.dff",
-      "url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/modloader/vehicle/dig_infernus.dff",
-      "size": 3145728,
-      "crc32": "2B5FEE06",
-      "sha256": "54762CBEA8B7AA2472D5AD1FA7D9B9B9852FC2136089F9A80D68B4F58FAD2E7B"
-    }
-  ],
-  "remove": [
-    "cleo\\dig_engine_sound.cs"
-  ]
+    "version":  2,
+    "name":  "DIG Audio Pack",
+    "files":  [
+                  {
+                      "path":  "audio/SFX/FEET.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_FEET.osw",
+                      "size":  138118,
+                      "crc32":  "A26FED7F"
+                  },
+                  {
+                      "path":  "audio/SFX/GENRL.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_GENRL.osw",
+                      "size":  9362373,
+                      "crc32":  "ADB1263C"
+                  },
+                  {
+                      "path":  "audio/SFX/PAIN_A.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_PAIN_A.osw",
+                      "size":  3247335,
+                      "crc32":  "6C99F459"
+                  },
+                  {
+                      "path":  "audio/SFX/SCRIPT.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_SCRIPT.osw",
+                      "size":  99239609,
+                      "crc32":  "CD4DB169"
+                  },
+                  {
+                      "path":  "audio/SFX/SPC_EA.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_SPC_EA.osw",
+                      "size":  40734626,
+                      "crc32":  "CE5E5BFF"
+                  },
+                  {
+                      "path":  "audio/SFX/SPC_FA.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_SPC_FA.osw",
+                      "size":  35259227,
+                      "crc32":  "5D02017A"
+                  },
+                  {
+                      "path":  "audio/SFX/SPC_GA.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_SPC_GA.osw",
+                      "size":  358311715,
+                      "crc32":  "F10CC149"
+                  },
+                  {
+                      "path":  "audio/SFX/SPC_NA.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_SPC_NA.osw",
+                      "size":  139343191,
+                      "crc32":  "D6A95E5A"
+                  },
+                  {
+                      "path":  "audio/SFX/SPC_PA.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_SFX_SPC_PA.osw",
+                      "size":  45319767,
+                      "crc32":  "6630E06B"
+                  },
+                  {
+                      "path":  "audio/STREAMS/AA.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_AA.osw",
+                      "size":  2553090,
+                      "crc32":  "6E4A3934"
+                  },
+                  {
+                      "path":  "audio/STREAMS/ADVERTS.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_ADVERTS.osw",
+                      "size":  22094516,
+                      "crc32":  "11FD6192"
+                  },
+                  {
+                      "path":  "audio/STREAMS/AMBIENCE.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_AMBIENCE.osw",
+                      "size":  22719112,
+                      "crc32":  "329B5C7D"
+                  },
+                  {
+                      "path":  "audio/STREAMS/BEATS.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_BEATS.osw",
+                      "size":  9733284,
+                      "crc32":  "9DC4A5F5"
+                  },
+                  {
+                      "path":  "audio/STREAMS/CH.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_CH.osw",
+                      "size":  23643254,
+                      "crc32":  "1DA4B725"
+                  },
+                  {
+                      "path":  "audio/STREAMS/CO.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_CO.osw",
+                      "size":  26237012,
+                      "crc32":  "EF657B12"
+                  },
+                  {
+                      "path":  "audio/STREAMS/CR.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_CR.osw",
+                      "size":  28343124,
+                      "crc32":  "3D0FC41D"
+                  },
+                  {
+                      "path":  "audio/STREAMS/CUTSCENE.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_CUTSCENE.osw",
+                      "size":  58162442,
+                      "crc32":  "E83711D6"
+                  },
+                  {
+                      "path":  "audio/STREAMS/DS.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_DS.osw",
+                      "size":  29491630,
+                      "crc32":  "0EA8D990"
+                  },
+                  {
+                      "path":  "audio/STREAMS/HC.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_HC.osw",
+                      "size":  29978537,
+                      "crc32":  "A7CCAA4A"
+                  },
+                  {
+                      "path":  "audio/STREAMS/MH.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_MH.osw",
+                      "size":  30158819,
+                      "crc32":  "7592D3E1"
+                  },
+                  {
+                      "path":  "audio/STREAMS/MR.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_MR.osw",
+                      "size":  25951626,
+                      "crc32":  "E4CBE215"
+                  },
+                  {
+                      "path":  "audio/STREAMS/NJ.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_NJ.osw",
+                      "size":  25533874,
+                      "crc32":  "68437064"
+                  },
+                  {
+                      "path":  "audio/STREAMS/RE.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_RE.osw",
+                      "size":  29309761,
+                      "crc32":  "20681F87"
+                  },
+                  {
+                      "path":  "audio/STREAMS/RG.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_RG.osw",
+                      "size":  25485757,
+                      "crc32":  "C73DC22D"
+                  },
+                  {
+                      "path":  "audio/STREAMS/TK.osw",
+                      "url":  "https://github.com/c8971216-coder/DIG-ANDROID/releases/download/base-v1/audio_STREAMS_TK.osw",
+                      "size":  42588058,
+                      "crc32":  "94361D79"
+                  }
+              ],
+    "remove":  [
+
+               ]
 }
