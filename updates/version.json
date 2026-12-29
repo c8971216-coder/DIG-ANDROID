@@ -6,5 +6,11 @@
   "changelog": "DIG Android Launcher initial release",
   "download_url": "",
   "manifest_url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/manifest.json",
-  "news_url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/news.json"
+  "news_url": "https://raw.githubusercontent.com/c8971216-coder/DIG-ANDROID/main/updates/news.json",
+  "base_pack": {
+    "version": "1",
+    "url": "",
+    "size": 0,
+    "sha256": ""
+  }
 }
